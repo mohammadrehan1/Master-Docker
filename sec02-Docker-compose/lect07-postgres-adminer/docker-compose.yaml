@@ -1,0 +1,15 @@
+version: "3.0"
+services:
+  postgres:
+    image: postgres
+    environment:
+      POSTGRES_USER: rehan
+      POSTGRES_PASSWORD: admin
+      POSTGRES_DB: product_db
+    volumes:
+    - ./data:/docker-entrypoint-initdb.d/
+  adminer:
+    image: adminer
+    restart: always
+    ports:
+    - "8080:8080"

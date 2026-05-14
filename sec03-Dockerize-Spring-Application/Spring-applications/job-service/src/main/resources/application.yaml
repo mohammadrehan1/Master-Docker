@@ -1,0 +1,12 @@
+#mongodb url format :
+  #mongodb://user:password@host:port/db
+spring:
+  application:
+    name: job-service
+  data:
+    mongodb:
+      uri: "mongodb://job_user:job_password@localhost:27017/job" #?authSource=job
+
+logging:
+  level:
+    org.springframework.data.mongodb.core.ReactiveMongoTemplate: DEBUG
